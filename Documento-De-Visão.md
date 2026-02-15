@@ -101,7 +101,8 @@ O produto será um sistema digital que implementa o fluxo de 5 etapas da Organiz
 8. Gerar Relatórios
 
 ## 6.1 Diagrama de Casos de Uso
-![Diagrama Indisciplina](https://github.com/user-attachments/assets/5653e618-ca38-484c-ab3c-9a9522bb895a)
+<img width="850" height="552" alt="CasosdeUso-Página-3 drawio" src="https://github.com/user-attachments/assets/b9eb7b34-9adb-4ef9-a864-73a509294f70" />
+
 
 ## 6.2 Fluxo de Casos de Usos
 
